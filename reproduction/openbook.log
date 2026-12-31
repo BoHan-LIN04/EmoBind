@@ -1,0 +1,69 @@
+Verified within-valence effects and held-out tests for 498 pairs and 55776 sealed responses.
+Verified error targeting and replacement quality and all eight attainable solver outcomes.
+Verified analytic and empirical forecast baselines and residual terms for all 24 settings.
+Verified CommonsenseQA on 407 triples, both directions and 76923 hashed input-to-output pairs.
+Verified pre-ingest GPU forecast from the first 200 triples for 25
+Verified pre-ingest GPU forecast from the first 200 triples for 3
+Verified CommonsenseQA on 407 triples, both directions and 76923 hashed input-to-output pairs.
+Verified 68376 GPU reader scores, input tokens and separate batch schedules.
+Verified CPU and GPU letter, probability, author and paired gain comparisons.
+Verified matched source and priority effects on all CommonsenseQA reviews.
+Verified constrained source predictions and attainable decision bounds for all panels.
+Verified 191296 ARC-Easy calls and 224 distinct source pairs per 24-question block. Checked archived scores and prompt digests.
+Verified held-out reviewer set sizes and decision ranges
+Verified pairwise challengers at every retention level on all 18816 masked sets.
+Verified transfer of frozen inverse temperatures to ARC-Easy triples.
+Verified 27648 same-valence calls, scores, batch token counts and archived prompt and reference digests.
+Verified complete and masked attribution among comments with the same sentiment.
+Verified the elimination test across team sizes and within each sentiment.
+Verified the one-row test for agreement on the complete assignment.
+Verified paired heading recovery, the competing priority rules and their budgets.
+Verified held-out temperature fitting, per-panel score guarantees and value comparisons.
+Verified label-free author and retention certificates at four checkpoints.
+Verified early stopping tests across all team sizes.
+Verified 136752 eligibility vectors, order, batch token totals and archived prompt digests.
+Verified the third report and changing the available reviewers on all 407 groups.
+Verified critical retention for all 1992 masked source columns and the blank controls.
+Verified all 16 pairs of reported signals and signed wordings per reader.
+Verified 135456 signed-form ABC vectors, order, batch token totals and archived prompt digests.
+Verified two matched headers, polarity mappings and all 135456 signed-form outputs.
+Verified within-rotation exchange log odds and the additive projection on the full cube.
+Checked relabelings, validation forecasts and prediction errors 25
+Checked relabelings, validation forecasts and prediction errors 3
+Checked relabelings, validation forecasts and prediction errors ll
+Verified the complete example from the first test triple.
+Verified response forecasts, including every held-out mask and name permutation for 25
+Recomputed the held-out diagnostic with public reports and private logits for solver 25
+Verified the correction decomposition and examples under signed judgments 25
+Verified centered swap effects on outcomes 25 masked
+Verified centered swap effects on outcomes 25 complete
+Verified centered swap effects on outcomes 25 near
+Verified the coverage partition and the fallback rule 25
+Reproduced matched-topic panels, joint and independent decisions 25
+Reproduced the two 15-call controls and input token counts 25
+Verified all contrasts between the sender, recipient and object of the reaction for reader 25
+Verified higher precision subset and full prefix checks for 25
+Verified both goals on the same prefix, reader 25
+Verified precision and simplification checks, reader 25
+Checked every combination of query, syntax, answer format and answer order 25
+Reader 25 fixed multiset effect, pp 28.347730640620718 verified every swap and projected response.
+Reader 25 paired attribution across 332 triples. 732 correct drafts and 878 successful independent solutions.
+Verified response forecasts, including every held-out mask and name permutation for 3
+Recomputed the held-out diagnostic with public reports and private logits for solver 3
+Verified the correction decomposition and examples under signed judgments 3
+Verified centered swap effects on outcomes 3 masked
+Verified centered swap effects on outcomes 3 complete
+Verified centered swap effects on outcomes 3 near
+Verified the coverage partition and the fallback rule 3
+Reproduced matched-topic panels, joint and independent decisions 3
+Reproduced the two 15-call controls and input token counts 3
+Verified all contrasts between the sender, recipient and object of the reaction for reader 3
+Verified higher precision subset and full prefix checks for 3
+Verified both goals on the same prefix, reader 3
+Verified precision and simplification checks, reader 3
+Checked every combination of query, syntax, answer format and answer order 3
+Reader 3 fixed multiset effect, pp 33.46349645076385 verified every swap and projected response.
+Reader 3 paired attribution across 332 triples. 732 correct drafts and 855 successful independent solutions.
+Verified centered swap effects for Llama
+Verified the two cross-family test contrasts for all 166 test groups and three rotations.
+Verified the complete external test, all assignments, corrected and spoiled answers, source votes, and simultaneous intervals.

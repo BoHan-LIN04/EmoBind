@@ -1,0 +1,5 @@
+Draft entries on their shortlists (included, total), correct then incorrect: [(672, 768), (144, 384)]
+25  384 scenes, 21012 unique calls, 3456 checked vectors
+3  384 scenes, 18450 unique calls, 3456 checked vectors
+ll  384 scenes, 15100 unique calls, 3072 checked vectors
+Verified 9984 prompt-derived score vectors

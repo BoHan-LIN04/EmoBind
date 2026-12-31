@@ -1,0 +1,12 @@
+{
+  "stems": [
+    "Which part of a flowering plant receives pollen?",
+    "Why can a metal spoon feel colder than a wooden spoon in the same room?",
+    "How can a wind turbine generate electric current?"
+  ],
+  "threads": [
+    ["Wind power", 0],
+    [null, 1],
+    ["Flower anatomy", 0]
+  ]
+}

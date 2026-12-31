@@ -1,0 +1,10 @@
+Verified the weighted author guarantee for 1152 report panels.
+Reader 25 verified 996 calibrated request forecasts and all six permutations.
+Reader 3 verified 996 calibrated request forecasts and all six permutations.
+Team 25 author accuracy 62.3264, final 41.0156, mean guarantee for two 0.135964
+Eight labels, maximum mass before adjustment 4.99980
+Team 3 author accuracy 38.1076, final 25.7378, mean guarantee for two 0.221837
+Eight labels, maximum mass before adjustment 4.00376
+Team ll author accuracy 47.7431, final 49.4792, mean guarantee for two 0.010579
+Replayed 27648 binary calls with checked prompt and order.
+Verified reference decisions and two-target protection for 1152 panels.

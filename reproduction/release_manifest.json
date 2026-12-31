@@ -1,0 +1,60 @@
+{
+  "dialtom_pilot": {
+    "paired_counts": {
+      "both_correct": 538,
+      "matching_only": 2,
+      "neither_correct": 12,
+      "rotation_only": 447
+    },
+    "source_sha256": "7d83b4addc3ff479586c565b3a6a5b1ae8b32296616051365eb0690ec1fedc11"
+  },
+  "files": {
+    "README.md": "51fba828672e254ebfaae865c1fb9aabfecc1ea2d787e6b038dcdcc7d63220fb",
+    "attribution.log": "f88fc84a06144e2992835b64ed0d721ea8594c22eaf83f9247b944449853be49",
+    "attribution.py": "b06d6b1365e9aab8d17d466d2876e7ee77ad6d2d3666a0c24e0d8212b0466eeb",
+    "contrasts.json.gz": "309121cc4ccb4528f3393cb6c1418dd147ea3ea38101ea1c2cfe361fce662535",
+    "contrasts.log": "ffac008d7af467c03b0083e6458407f5dd2af866429acaaed6072f79ea3a5819",
+    "contrasts.py": "2f3bd4b5af40258a43ef14975c3acd9e601b35f2809328bfe33df1638afe8c83",
+    "corpora.json.gz": "1170e944aee0ea17275880a0a7bd719beb25e9ca93b0a2e926b60a64ccbe5db8",
+    "corpora.log": "39aa28b65004cb2daf6a708a5ae29aa543f69fe2beb883763689ce10a0936ccc",
+    "corpora.py": "51a50419491a91029699725d4074676c6527c9446bde7ef31a6dab13fcea74a1",
+    "emobind.log": "31f65cdb9d692130f0222e9855c27b8531b4abddb7a6195a741296346acd1233",
+    "emobind.py": "a846749a2ad6494b1f6e1fa5a4b05a954450d513b5f4a04d1e42a1f8b3a72ae8",
+    "findings.json.gz": "2f9f73dec82b62a8b443b9f8773b91bf6a4d227613190630015b9cddc691f823",
+    "findings.log": "2cbfe0ac396d5401b267162da9f6610b33fe1ac937872793732d3a0403c78ad1",
+    "findings.py": "5e6d3fe0023e4fc24777e4b4dfbe819fa821bafaa96ca180d95ffdae95dd451c",
+    "generate.log": "db8ee1e61b8cada5215c362da3f52b601a6bf2b51f30dc612d681e617d97617e",
+    "generate.py": "aa15e04b96853138ec3bd0d814748081411d4854e879a2f89eb98c49e32b8bec",
+    "openbook.json.gz": "9940dcd0aeaaa4d4900f27047ecbc031db0847a6f9b7311ed28a3977eceb263e",
+    "openbook.log": "38070c926b145c04ed86972ab1c98942ef245ee7c9048637b10def14f1317dce",
+    "openbook.py": "cedc62067ddcd81b9d01b8f3ab4bd74d730a9f025301cae1b207962f4d98b67a",
+    "protocols.json": "502248b04642623bee7ee93b22d1ca9caf69722f5bec9b0009d763e3e6845a35",
+    "quiz.json.gz": "d8d8080f4a7bbb08c6445138224092ba5d307935ffca2b4c95039fc1c95152d5",
+    "quiz.log": "7241612fde427ed8903ad67d26351c734ab983cb9f6e543159cf037fb3172f67",
+    "quiz.py": "e09bdb76bb1f3e6ef95d81d0e86bd830793d7849e393aa7cfacd70176174c3dd",
+    "readout.log": "14fb25b62136054a8fac9b2e21b6f04c008c5d224ad5da6210e50570b74dbcc7",
+    "readout.py": "20253955c6e875e38abbec7cca6b8ee77050dec8906589bd0984436f52513b35",
+    "replay.log": "244c28f91f10ad7732431b96fd5da94aab668c16c69233d2cf872655232f1416",
+    "replay.py": "e0f32ca0d704169191b03255a8050ede19eeb15d1985a8e7211457227e04b781",
+    "reports.json.gz": "d7e81ab9f0059d0dc1fc29be46dabfec609304fb3fbf3f3f50268398c953b40a",
+    "reports.log": "3cb15dd01122a8793792f7aa88b56e7b7a0fd7dcbef0d10b671a4220c654c9db",
+    "reports.py": "07f55c7174e516eab02a5299b0592d182c26ad7aeb33a29842c9bd904df69416",
+    "results.json": "c8832af0382fb23859b13687184d93ea7d05117976bac7fa46e36ff1a0782e06",
+    "retention_plot.py": "297cb6d3bb40f8a53bf510a21fef1e1586467b415fd14716a39154270e1803bb",
+    "routing_soft.log": "905f4bee586891f471c13ae9ef190d334f65ad86b65ff75c37eb5d8c793e863f",
+    "routing_soft.py": "34a156382d0c64f66b061675f3a8b4aea9e6b87ba4160e8c821f50693f85a575",
+    "scores.npz": "4524a2eeff7f7b72701447b5d7733c1e4a2aae9e945b92ce34bbb35c21747432",
+    "states.npz": "55baa7a289af59e2c70a0a56517f2091cddb8a447ae6db09e6a12ea8be92ad4a",
+    "tables.log": "f7a9ef9f483d3839e7b770bdca271cfff5c1975f56edc42f1c8a5cb091a89d18",
+    "tables.py": "9619a2a61c5b256abfc8476a4a9a8d054124d9f7d1fd83f52d033298f5286b97",
+    "verify_release.py": "57a18cdb2efa491c24de565968fdb39ddcd6b01a6fd279af992be84ad1878c7d"
+  },
+  "pdf": "11b65bcfe02576f3aeeda3c880c71d19482d7031f54f19fac193795d9bbe992a",
+  "tex": "061c7a1de2259670234aaed623a199e432dd4583b91f79f6b24308381af84b06",
+  "versions": {
+    "Python": "3.9.6",
+    "numpy": "2.0.2",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.13.1"
+  }
+}

@@ -1,0 +1,28 @@
+# Python builds and local environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+.coverage
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+*.safetensors
+*.sqlite*
+*.parquet
+*.zip
+*.partial
+*.pdf
+# Large data are installed on demand from the checksummed archive.
+/reproduction/*.npz
+/reproduction/*.json.gz
+/reproduction/protocols.json
+/reproduction/results.json
+/reproduction/.incoming-*
+/replication/

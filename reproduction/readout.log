@@ -1,0 +1,11 @@
+all duty percentage correct with same, then opposite option meanings 86.621 20.898
+fitted duty percentage correct with same, then opposite option meanings 85.84 18.652
+residual duty percentage correct with same, then opposite option meanings 85.059 65.82
+sub mean common, code-specific and total effects [1.4985, 6.6006, 8.099]
+rest mean common, code-specific and total effects [0.1018, 0.0674, 0.1692]
+all mean common, code-specific and total effects [1.6094, 6.6594, 8.2688]
+random mean common, code-specific and total effects [0.0069, -0.0022, 0.0048]
+Verified 4096 conditions with 15 intervention arms per condition.
+Verified all uncached intervention scores, independent split and realized transfer lengths.
+Verified original contrasts for both orders, assignments, wordings and responsibilities.
+Verified all modal responses, duties, code reversals and intervals over 128 reports.

@@ -1,0 +1,29 @@
+Wording 0 wins vs better single change and better full swap 128 102 of 128
+Wording 0 RSE of B, C, composition and reverse [1.03392 0.93863 0.48418 1.77485]
+Wording 1 wins vs better single change and better full swap 128 127 of 128
+Wording 1 RSE of B, C, composition and reverse [1.08273 1.01257 0.38296 3.35515]
+Cosines of direct, left and right changes across wordings [ 0.587  -0.0117 -0.4555]
+Projected RMS, mean gap and percent of squared residual off plane [ 1.1891  0.4823 96.1647]
+Order cosines, all dimensions and learned subspace [-0.05395  0.13592]
+Responsibility, arithmetic, unit and interaction (pp) [ 6.9666 -7.8231  7.3949]
+Interaction interval (pp) [5.0632 9.9377]
+patch learned, random rank, random norm, mean absolute learned shift (pp) [7.61031 0.04801 0.27369 8.50328]
+Donor-directed request probability before and after (%) [46.14   53.7503]
+Learned transfer and advantage over norm control, intervals (pp) [[5.0456, 10.554], [4.8603, 10.2175]]
+joint learned, random rank, random norm, mean absolute learned shift (pp) [-8.240000e-03 -1.807000e-02 -9.498000e-02  2.246047e+01]
+Request changed / unchanged by fault: [pairs, alpha only correct, beta only correct] [[[161, 111, 16], [95, 1, 0]], [[165, 18, 125], [91, 0, 1]]]
+Outcome discordant, of which changed request: 272 270
+Team accuracy A/B by fault (%) [48.4375 10.9375 29.6875 71.875 ] crossover 0.52941
+Mixture means and intervals (pp) [-26.25, -2.3438, 21.5625] [[-31.3281, -21.3281], [-7.2266, 2.1484], [14.8438, 27.8906]]
+F3 rescored and retained all 7168 outputs. 8 were invalid, 5 were truncated.
+F3 counts by fault. First emotion on arithmetic vs units, 128 problems x 2 duties = 256 requests per arm.
+curiosity|approval arithmetic fault, arithmetic requests 170 vs 45 (+48.828125 pp), correct 124 vs 28 (+37.500000 pp)
+curiosity|approval units fault, arithmetic requests 168 vs 45 (+48.046875 pp), correct 76 vs 184 (-42.187500 pp)
+confusion|relief arithmetic fault, arithmetic requests 59 vs 125 (-25.781250 pp), correct 41 vs 93 (-20.312500 pp)
+confusion|relief units fault, arithmetic requests 56 vs 121 (-25.390625 pp), correct 170 vs 112 (+22.656250 pp)
+fear|optimism arithmetic fault, arithmetic requests 111 vs 60 (+19.921875 pp), correct 82 vs 43 (+15.234375 pp)
+fear|optimism units fault, arithmetic requests 109 vs 57 (+20.312500 pp), correct 126 vs 170 (-17.187500 pp)
+curiosity|approval joint p 0.00390625, Holm adjusted 0.01171875 (256 family sign patterns)
+confusion|relief joint p 0.00390625, Holm adjusted 0.01171875 (256 family sign patterns)
+fear|optimism joint p 0.00390625, Holm adjusted 0.01171875 (256 family sign patterns)
+Verified three sets of 128 problems, including 3584 raw hidden states, 7168 patch arms and 7168 team outcomes.

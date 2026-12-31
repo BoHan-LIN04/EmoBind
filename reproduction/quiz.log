@@ -1,0 +1,7 @@
+Verified matched counterfactual choices, sender 3 reader 25
+Verified validation reader 25 on 98 triples with new instructions and no repeated IDs.
+Verified matched counterfactual choices, sender 25 reader 3
+Verified validation reader 3 on 98 triples with new instructions and no repeated IDs.
+Reader 25 drafts correct 861 solutions correct 1047 of 1155
+Reader 3 drafts correct 861 solutions correct 1045 of 1155
+Verified 2 science readers on 1116 training and 1155 test questions with anonymous message and score reconstruction.

@@ -1,0 +1,130 @@
+    verified two reviewers 25 2048 decisions, nine rules and paired intervals
+    verified two reviewers 3 2048 decisions, nine rules and paired intervals
+    verified intervention at fixed reactions and six orders for 25 on 633 exchanges.
+    verified independent OpenBookQA contrasts 25 332
+    verified intervention at fixed reactions and six orders for 3 on 790 exchanges.
+    verified independent OpenBookQA contrasts 3 332
+25     target    final   95% interval on final
+   change +6.38     +7.34 [ 2.04 12.85]
+    checked primary table, paired controls and eight report families
+    rate, covariance, alternatives [1.35 4.75 1.24]
+    q, min, observed, max [67.8   6.21 41.02 70.62]
+    key relocation 25 -4.51 [-10.68   2.08]
+    key relocation ll -0.78 [-4.95  4.17]
+    attribution, three vs collapsed to two meld 3.09
+    attribution, three vs collapsed to two go 2.73
+    attribution, three vs collapsed to two reports 1.91
+    attribution, three vs collapsed to two deli 0.28
+    attribution, three vs collapsed to two arc 0.0
+    verified field mix, priorities, and all matched fault exchanges 25
+    source score 25 deli raw to joint [2.9139 1.8032]
+    source score 25 go raw to joint [2.7102 0.7114]
+    source score 25 meld raw to joint [2.3205 1.3537]
+    source score 25 report raw to joint [1.7718 0.8318]
+    source score 25 science raw to joint [0.0359 0.0037]
+    all true pairs and alternative author assignments checked 25
+    aligned minus permuted link_original25 4.64
+    original value, risk, direct [51.82 48.96 46.35]
+    aligned minus permuted link_ll25 2.75
+    ll value, risk, direct [49.91 53.12 49.91]
+    Llama-specific pilot, value 53.299
+    changed words, anonymous/travel/signed [ 4.19  3.57 11.39]
+    DeliData attribution 4.14
+    late-key transfer go [0.24 0.12]
+    late-key transfer meld [0.2  0.33]
+    late-key transfer report [0.9  0.18]
+    aligned minus permuted link_science25 13.59
+    ARC net gain known v uniform, joint v independent [14.94  0.78]
+    repeated risk-model fits, cue comparisons and sampling intervals 25
+    random marker, group intervals and break-even prevalence 25
+    all label rotations on eight comments 25
+    development-selected scales and test losses 25
+    verified robust envelopes 25 11760 largest primal-dual gap 9e-08
+    verified robust envelopes 25 11760 largest primal-dual gap 2.88e-06
+    bearer and topic held apart 25 [15.53, 23.66]
+    complete byline permutation tests passed 25
+    signal polarity, roles and outcomes 25
+    matched key computations 25
+    balanced sets, leave-out cells and identified intervals 25
+    peer disclosures and routing input lengths 25
+    one or more withheld topics 25
+    unchanged focal reaction and score 25
+    conditional policy mixture, primal and dual bounds 25
+    valence under fixed answers and verdict cells 25
+    new ARC items, elicitation, provider substitution and controls 25
+    same possible requests for all four channels 25 test
+    same possible requests for all four channels 25 valid
+    all six ways to vary the third sender 25 test
+    all six ways to vary the third sender 25 valid
+    paired target answers, menus and link scores 25
+    attributed private expressions and free verification 3 25 original 80 of 385
+    attributed private expressions and free verification 3 25 valid 138 of 294
+    after opening the faulty field: number, unit, period [ 11 107 118] out of [128 128 128]
+3     target    final   95% interval on final
+   change +8.42     -10.42 [-14.8   -6.21]
+    checked primary table, paired controls and eight report families
+    rate, covariance, alternatives [ 0.55 -4.09 -6.88]
+    q, min, observed, max [43.79  0.   25.74 61.46]
+    key relocation 3 20.96 [16.49 25.09]
+    key relocation ll 14.63 [10.85 18.53]
+    attribution, three vs collapsed to two meld 2.41
+    attribution, three vs collapsed to two go 3.51
+    attribution, three vs collapsed to two reports -2.52
+    attribution, three vs collapsed to two deli -0.5
+    attribution, three vs collapsed to two arc 0.0
+    verified field mix, priorities, and all matched fault exchanges 3
+    source score 3 deli raw to joint [4.1791 2.5041]
+    source score 3 go raw to joint [3.4785 0.8791]
+    source score 3 meld raw to joint [3.5897 1.5992]
+    source score 3 report raw to joint [2.2127 1.2002]
+    source score 3 science raw to joint [0.0167 0.0012]
+    all true pairs and alternative author assignments checked 3
+    aligned minus permuted link_original3 0.13
+    original value, risk, direct [39.06 33.33 35.94]
+    aligned minus permuted link_ll3 0.03
+    ll value, risk, direct [41.23 41.06 40.71]
+    Llama-specific pilot, value 42.014
+    changed words, anonymous/travel/signed [-0.23 -1.83  9.43]
+    DeliData attribution 1.93
+    late-key transfer go [0.23 0.04]
+    late-key transfer meld [ 0.29 -0.02]
+    late-key transfer report [0.27 0.31]
+    aligned minus permuted link_science3 14.5
+    ARC net gain known v uniform, joint v independent [15.93  0.26]
+    repeated risk-model fits, cue comparisons and sampling intervals 3
+    random marker, group intervals and break-even prevalence 3
+    all label rotations on eight comments 3
+    development-selected scales and test losses 3
+    verified robust envelopes 3 11760 largest primal-dual gap 5e-08
+    verified robust envelopes 3 11760 largest primal-dual gap 6.24e-06
+    bearer and topic held apart 3 [43.37, 35.59]
+    complete byline permutation tests passed 3
+    signal polarity, roles and outcomes 3
+    matched key computations 3
+    balanced sets, leave-out cells and identified intervals 3
+    peer disclosures and routing input lengths 3
+    one or more withheld topics 3
+    unchanged focal reaction and score 3
+    conditional policy mixture, primal and dual bounds 3
+    valence under fixed answers and verdict cells 3
+    new ARC items, elicitation, provider substitution and controls 3
+    same possible requests for all four channels 3 test
+    same possible requests for all four channels 3 valid
+    all six ways to vary the third sender 3 test
+    all six ways to vary the third sender 3 valid
+    paired target answers, menus and link scores 3
+    attributed private expressions and free verification 25 3 original 159 of 385
+    attributed private expressions and free verification 25 3 valid 74 of 294
+ll     target    final   95% interval on final
+   change +0.91     -2.34 [-9.64  4.95]
+    checked primary table, paired controls and eight report families
+    rate, covariance, alternatives [ 0.32 -1.04 -1.63]
+    key relocation ll 0.0 [-2.6   2.34]
+    attribution, three vs collapsed to two reports 1.04
+    verified field mix, priorities, and all matched fault exchanges ll
+    source score ll report raw to joint [1.1475 0.9477]
+    all true pairs and alternative author assignments checked ll
+All four roles and factorial replacements verified.
+    Bonus wording audit complete
+    independent goal reader, unfiltered 128 reports checked
+Verified 91099 assertions including normalization, point, and interval identities.

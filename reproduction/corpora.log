@@ -1,0 +1,12 @@
+Verified 25 all 57856 late-query score vectors and both file keys.
+Verified 3 all 57856 late-query score vectors and both file keys.
+   Weighted pairs and observed human authors 25 327
+Checked spontaneous repetition in 327 teams and 681 pairs of distinct speakers, model 25
+   Weighted pairs and observed human authors 3 327
+   Checked 200 independent nonlinear programs for bounded author weights
+Checked spontaneous repetition in 327 teams and 681 pairs of distinct speakers, model 3
+   Verified attendance checks and paired comparisons in 4620 panels 25
+   Checked all repetitions and ordinary ARC panels with a two-thirds bound 25
+   Verified attendance checks and paired comparisons in 4620 panels 3
+   Checked all repetitions and ordinary ARC panels with a two-thirds bound 3
+Verified 97 MELD groups with distinct labels, 561 GoEmotions triples, 210 test and 80 development groups of eight and 302 DeliData groups.
